@@ -7,6 +7,27 @@ Ik heb gekozen voor wikaroundandfindout heb ik gekoppeld via transip aan de gith
 
 Beschrijf hoe je aanpassingen aan jouw pagina kunt maken en hoe je er voor zorgt dat die op het web gepubliceerd worden.
 Ik kan aanpassingen maken in vscodium, als ik ze daar opsla worden ze automatisch doorgevoerd naar mijn domein pagina
+woensdag 11 nov:
+
+### Interactie Nicky
+
+![Interactie Nicky](./readme-images/interactienicky.jpg)
+
+### Schetsen Charley
+
+![Schets 1](./readme-images/schetsen1.jpg)
+![Schets 2](./readme-images/schetsen2.jpg)
+![Schets 3](./readme-images/schetsen3.jpg)
+
+### Praktische CSS Justus
+
+![Praktische CSS 1](./readme-images/praktischecss1.jpg)
+![Praktische CSS 2](./readme-images/praktischecss2.jpg)
+
+### CSS: Fonts, kleuren en effecten Sanne
+
+![CSS fonts en kleuren 1](./readme-images/cssfontsenkleuren1.jpg)
+![CSS fonts en kleuren 2](./readme-images/cssfontsenkleuren2.jpg)
 
 maandag 16 november:
 
@@ -36,7 +57,27 @@ maandag 16 november:
    mijn ultieme doel:
    Ik wil een website maken die voelt als een chaotische verzameling van internetherinneringen een combi van de funky uitraling van het oude internet en de absurde internetcultuur van nu. "the internet wasnt made to make sense. Neither was my brain"
 
-woensdag 18 nov
+dinsdag 17 nov:
+
+### Practicum – Light & Dark
+
+#### Oefening 1 – Light & Dark 101
+
+Bij deze oefening heb ik kennisgemaakt met custom properties en de `light-dark()` functie. Ik heb gekozen voor een paars kleurenschema waarbij de achtergrond, tekst en border veranderen afhankelijk van het actieve thema.
+
+#### Oefening 2 – Twee thema's
+
+Bij deze oefening heb ik dezelfde techniek toegepast op een kattenwinkel. Ik heb gekozen voor beige en bruine kleuren, omdat ik deze wel bij de website vond passen. Daarnaast heb ik de hover states, buttons en cards gestyled. Met de radio buttons kon ik makkelijk wisselen tussen de twee thema's.
+
+#### Oefening 3 – Responsive afbeelding
+
+Bij deze oefening heb ik gewerkt met het `picture` element. Met behulp van AI heb ik drie extra varianten van de originele afbeelding gemaakt. Hierdoor kan de browser een andere afbeelding tonen afhankelijk van de schermgrootte en het kleurenthema.
+
+#### Reflectie
+
+Ik vond dit een nuttig practicum, omdat ik hiervoor niet wist dat het maken van een light en dark mode zo makkelijk kon zijn. Vooral custom properties vind ik handig, omdat je hiermee niet steeds op verschillende plekken in je CSS kleuren hoeft aan te passen. Dit zou ik ook kunnen toepassen in mijn eigen Digital Garden.
+
+woensdag 18 nov workshop 2
 Vragenlijst:
 
 Eigen verbinding:​
@@ -75,3 +116,49 @@ Is het idee expressief? Zit er genoeg uitdaging is? Ga je hiermee nieuwe CSS tec
 Ja hoe dan ook! ik heb niet heel veel ervaring met coderen dus bijna alles is wel nieuw voor mij eigenlijk. De css gaat echt wel terug komen, want het moet heel kunstelijk en kleurrijk worden, de content word relatief vanzelfsprekend. Ik zie wel veel animaties, gekke hovers, gifs, of feedback op knoppen of verassende effecten waarmee ik moet gaan experimenteren.
 Is het idee leuk en verrassend? Heb je zin om 'dit ontwerp' te maken?
 Jaa ik heb er helemaal zin in, ik heb mu een hele visuele visie voor me, en allemaal ideeen die zich opstapelen etc. Dus ik ben wel excited om dit stap voor stap in elkaar te zetten en om steeds het uit te breiden, en om echt uets uit te gaan werken.
+
+woensdag 18 nov practicum mooie kleuren en gradients
+
+### Practicum – Mooie kleuren en gradients
+
+#### Oefening 1 – De zes gradients
+
+Bij deze oefening heb ik geoefend met verschillende soorten gradients, zoals linear, radial en conic gradients. Ook heb ik geleerd hoe je de grootte, positie en herhaling van een achtergrond kunt aanpassen en meerdere gradients kunt combineren.
+
+#### Oefening 2 – Vlaggen en co
+
+Bij deze oefening heb ik zes verschillende vlaggen gemaakt met alleen CSS. Hierbij heb ik gebruikgemaakt van custom properties en color-stops. Ik vond het vooral interessant dat je dit kunt maken zonder iets aan de HTML te veranderen.
+
+#### Oefening 3 – Gradients animeren
+
+Bij deze oefening heb ik kennisgemaakt met `@property`, transitions en keyframes. Hiermee kun je gradients laten bewegen wanneer je met je muis over een element gaat. Ik vond deze oefening wel wat ingewikkelder dan de vorige twee.
+
+#### Reflectie
+
+Ik denk dat ik veel van dit practicum kan toepassen in mijn eigen Digital Garden. Vooral de bewegende gradients en herhalende patronen passen goed bij de chaotische en retro uitstraling die ik wil creëren.
+
+vrijdag 20 nov workshop 3
+
+vrijdag 20 nov practicum grid 101 + media queries 101 (sanne)
+
+maandag 23 nov worksop 4
+
+dinsdag 24 nov practicum everything images
+
+woensdag 25 nov workshop 5
+
+woensdag 25 nov practicum hulp met laatste loodjes
+
+vrijdag 27 nov voortgang + retrospective
+
+maandag 30 nov workshop 6
+
+dinsdag 1 dec practicum
+
+woensdag 2 december workshop 7
+
+woensdag 2 december practicum
+
+vrijdag 4 december workshop
+
+vrijdag 4 december practicum
