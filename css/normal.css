@@ -15,6 +15,13 @@
 
 html {
   color-scheme: light dark;
+
+  --background: light-dark(#008080, #101820);
+  --window: light-dark(#c0c0c0, #303030);
+  --titlebar: light-dark(#000080, #252560);
+  --text: light-dark(#000000, #ffffff);
+  --border-light: light-dark(#ffffff, #808080);
+  --border-dark: light-dark(#808080, #101010);
 }
 
 /**************************
@@ -33,6 +40,8 @@ img {
 
 body {
   font-family: "Comic Relief", system-ui;
+  background-color: var(--background);
+  color: var(--text);
 }
 
 /**************************
@@ -59,3 +68,21 @@ main {
 /**************************
 * MARK: Section ...
 **************************/
+article {
+  background-color: var(--window);
+  border: 0.2em solid var(--border-light);
+  box-shadow: 0.2em 0.2em var(--border-dark);
+  margin-bottom: 1em;
+  padding: 0.3em;
+}
+
+article h2 {
+  background-color: var(--titlebar);
+  color: var(--border-light);
+  margin: 0;
+  padding: 0.3em;
+}
+
+article p {
+  padding: 0.5em;
+}
