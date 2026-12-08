@@ -57,9 +57,9 @@ maandag 16 november:
    mijn ultieme doel:
    Ik wil een website maken die voelt als een chaotische verzameling van internetherinneringen een combi van de funky uitraling van het oude internet en de absurde internetcultuur van nu. "the internet wasnt made to make sense. Neither was my brain"
 
-dinsdag 17 nov:
-
 ### Practicum – Light & Dark
+
+dinsdag 17 nov:
 
 #### Oefening 1 – Light & Dark 101
 
@@ -77,11 +77,11 @@ Bij deze oefening heb ik gewerkt met het `picture` element. Met behulp van AI he
 
 Ik vond dit een nuttig practicum, omdat ik hiervoor niet wist dat het maken van een light en dark mode zo makkelijk kon zijn. Vooral custom properties vind ik handig, omdat je hiermee niet steeds op verschillende plekken in je CSS kleuren hoeft aan te passen. Dit zou ik ook kunnen toepassen in mijn eigen Digital Garden.
 
-woensdag 18 nov workshop 2
+### workshop 2
+
+woensdag 18 nov
 Vragenlijst:
-
 Eigen verbinding:​
-
 Wat is voor jou de essentie van wat je hebt gepresenteerd qua onderwerp en geschreven/beeldende content? ​
 De essentie is dat ik een garden wil maken vol met chaotische internetcultuur elementen die ik zelf herken. Een chaotische leuke en grappige plek.
 Heeft 'de ander' een aanvulling op je onderwerp?​
@@ -91,9 +91,7 @@ unhinged, crazy, funky, choatisch, persoonlijk
 Welke inspiratie kun je uit je 25 afbeeldingen halen. Stijl, een gevoel, vorm, enz.​
 kleurrijk, chaotisch heel veel iconen en memes. Verschillende internet stijlen combineren.
 ​
-
-Een stip op de horizon​
-
+Een stip op de horizon​:
 Wat zou je willen vertellen over het onderwerp aan een ander? en hoe zou je dat voor je kunnen zien? middels welke beeld, tekst, animatie, inhoudelijke content? (bijv. Ik wil voornamelijk afbeeldingen tonen, als een soort Pinterest, of ik wil muziek fragmenten laten horen, of ik gebruik korte teksten met eigen foto's). ​
 Ik wil dit laten zien als een chaotische, interactieve website. Met memes, GIF's, oude internetbeelden, korte persoonlijke teksten en animaties. Bezoekers kunnen zelf rondklikken, pop-ups openen en verborgen elementen ontdekken. Het moet voelen alsof je door mijn internetbrein navigeert.
 Vul deze zin aan:
@@ -117,9 +115,9 @@ Ja hoe dan ook! ik heb niet heel veel ervaring met coderen dus bijna alles is we
 Is het idee leuk en verrassend? Heb je zin om 'dit ontwerp' te maken?
 Jaa ik heb er helemaal zin in, ik heb mu een hele visuele visie voor me, en allemaal ideeen die zich opstapelen etc. Dus ik ben wel excited om dit stap voor stap in elkaar te zetten en om steeds het uit te breiden, en om echt uets uit te gaan werken.
 
-woensdag 18 nov practicum mooie kleuren en gradients
-
 ### Practicum – Mooie kleuren en gradients
+
+woensdag 18 nov
 
 #### Oefening 1 – De zes gradients
 
@@ -137,7 +135,11 @@ Bij deze oefening heb ik kennisgemaakt met `@property`, transitions en keyframes
 
 Ik denk dat ik veel van dit practicum kan toepassen in mijn eigen Digital Garden. Vooral de bewegende gradients en herhalende patronen passen goed bij de chaotische en retro uitstraling die ik wil creëren.
 
-vrijdag 20 nov workshop 3
+### workshop 3
+
+vrijdag 20 nov
+Vanuit mijn Crazy 8-schetsen verder gewerkt aan verschillende mobiele ontwerprichtingen. Gekozen voor een retro desktop, geïnspireerd op Windows 98. Mijn schets vertaald naar een semantische HTML-structuur. Een eerste CSS-opzet gemaakt met custom properties, kleuren en retro computervensters. Dit ontwerp spreekt mij het meeste aan omdat het webby is, het voelt niet als standaard website, het interactief en uitbreidbaar door de meerdere mappen.
+check-out: welke feedback heb ik gehad? NOG AANVULLEN
 
 vrijdag 20 nov practicum grid 101 + media queries 101 (sanne)
 
@@ -162,3 +164,7 @@ woensdag 2 december practicum
 vrijdag 4 december workshop
 
 vrijdag 4 december practicum
+
+maandag 7 december workshop
+
+dinsdag 8 december practicum
