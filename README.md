@@ -2,6 +2,7 @@
 
 vrijdag 20 nov practicum grid 101 + media queries 101 (sanne)
 Tijdens dit practicum heb ik geleerd hoe ik met CSS Grid een layout kan opbouwen met verschillende kolommen en rijen. Ook heb ik geoefend met macro- en micro-layouts en het responsive maken van een card door middel van media queries. Ik vind het handig dat je vanuit een mobiele versie steeds verder kunt uitbreiden naar grotere schermen. Dit kan ik goed toepassen in mijn eigen Digital Garden, omdat ik wil dat de computervensters zich aanpassen aan de schermgrootte.
+
 <img src="./readme-images/practicumgrids1.png" width="200" alt="codepen sc van oefeningen">
 <img src="./readme-images/practicumgrids2.png" width="200" alt="codepen sc van oefeningen">
 <img src="./readme-images/practicumgrids3.png" width="200" alt="codepen sc van oefeningen">
