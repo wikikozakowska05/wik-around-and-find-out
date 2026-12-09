@@ -1,3 +1,5 @@
+### Workshop 1
+
 Check out: mon 9 nov
 Leg uit wat een source hosting platform is en voor welke jij gekozen hebt.
 een online dienst waarbij je ruimte huurt op een krachtige computer (een server) die 24 uur per dag met het internet is verbonden. Ik heb gekozen voor github
@@ -11,23 +13,23 @@ woensdag 11 nov:
 
 ### Interactie Nicky
 
-![Interactie Nicky](./readme-images/interactienicky.jpg)
+<img src="./readme-images/interactienicky.jpg" width="200" alt="schets van nieuw ontwerp.">
 
 ### Schetsen Charley
 
-![Schets 1](./readme-images/schetsen1.jpg)
-![Schets 2](./readme-images/schetsen2.jpg)
-![Schets 3](./readme-images/schetsen3.jpg)
+<img src="./readme-images/schetsen1.jpg" width="200" alt="schetsen oefenen.">
+<img src="./readme-images/schetsen2.jpg" width="200" alt="schetsen oefenen.">
+<img src="./readme-images/schetsen3.jpg" width="200" alt="schetsen oefenen.">
 
 ### Praktische CSS Justus
 
-![Praktische CSS 1](./readme-images/praktischecss1.jpg)
-![Praktische CSS 2](./readme-images/praktischecss2.jpg)
+<img src="./readme-images/praktischecss1.png" width="200" alt="css opfrissen">
+<img src="./readme-images/praktischecss2.png" width="200" alt="css opfrissen.">
 
 ### CSS: Fonts, kleuren en effecten Sanne
 
-![CSS fonts en kleuren 1](./readme-images/cssfontsenkleuren1.jpg)
-![CSS fonts en kleuren 2](./readme-images/cssfontsenkleuren2.jpg)
+<img src="./readme-images/cssfontsenkleuren1.png" width="200" alt="schetsen oefenen.">
+<img src="./readme-images/cssfontsenkleuren2.jpg" width="200" alt="schetsen oefenen.">
 
 maandag 16 november:
 
@@ -59,19 +61,22 @@ maandag 16 november:
 
 ### Practicum – Light & Dark
 
-dinsdag 17 nov:
+dinsdag 17 nov
 
 #### Oefening 1 – Light & Dark 101
 
 Bij deze oefening heb ik kennisgemaakt met custom properties en de `light-dark()` functie. Ik heb gekozen voor een paars kleurenschema waarbij de achtergrond, tekst en border veranderen afhankelijk van het actieve thema.
+<img src="./readme-images/practicumlightendarkoefening1.png" width="200" alt="codepen van oefening 1">
 
 #### Oefening 2 – Twee thema's
 
 Bij deze oefening heb ik dezelfde techniek toegepast op een kattenwinkel. Ik heb gekozen voor beige en bruine kleuren, omdat ik deze wel bij de website vond passen. Daarnaast heb ik de hover states, buttons en cards gestyled. Met de radio buttons kon ik makkelijk wisselen tussen de twee thema's.
+<img src="./readme-images/practicumlightendarkoefening2.png" width="200" alt="codepen van oefening 2">
 
 #### Oefening 3 – Responsive afbeelding
 
 Bij deze oefening heb ik gewerkt met het `picture` element. Met behulp van AI heb ik drie extra varianten van de originele afbeelding gemaakt. Hierdoor kan de browser een andere afbeelding tonen afhankelijk van de schermgrootte en het kleurenthema.
+<img src="./readme-images/practicumlightendarkoefening2.png" width="200" alt="codepen van oefening 3">
 
 #### Reflectie
 
@@ -167,4 +172,8 @@ vrijdag 4 december practicum
 
 maandag 7 december workshop
 
-dinsdag 8 december practicum
+### practicum toegangelijkheid
+
+dinsdag 8 december
+Tijdens dit practicum heb ik geleerd hoe belangrijk toegankelijkheid is bij het ontwerpen van een website. Ik heb geoefend met toetsenbordnavigatie, focus states, skiplinks, semantische HTML en het verbeteren van kleurcontrast. Wat ik interessant vind, is dat kleine aanpassingen in de code een groot verschil kunnen maken voor de gebruikerservaring, zonder dat de website er heel anders uitziet. Ook is het interessant dat we ook aan de gebruikerservaring van blinde mensen moeten denken, en elementen aanpassen waar we eerst niet bij stil staan. Bij mijn eigen Digital Garden wil ik hier ook rekening mee houden, vooral bij het openen van de mappen en vensters.
+<img src="./readme-images/biweeklygeek21.png" width="200" alt="Bi-weekly geek 2 deelvragen bedenken.">
