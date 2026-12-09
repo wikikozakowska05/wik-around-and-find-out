@@ -16,14 +16,22 @@
 html {
   color-scheme: light dark;
 
-  --background: light-dark(#008080, #101820);
-  --window: light-dark(#c0c0c0, #303030);
-  --titlebar: light-dark(#000080, #252560);
-  --text: light-dark(#000000, #ffffff);
-  --border-light: light-dark(#ffffff, #808080);
-  --border-dark: light-dark(#808080, #101010);
+  --background: light-dark(#ffed00, #008080);
+  --window: light-dark(#ffb5ec, #c0c0c0);
+  --titlebar: light-dark(#7628ce, #000080);
+  --text: light-dark(#202020, #ffffff);
+  --window-text: #000000;
+  --title-text: #ffffff;
+  --border-light: light-dark(#aaff00, #ffffff);
+  --border-dark: light-dark(#7628ce, #808080);
+}
+html:has([value="light"]:checked) {
+  color-scheme: light;
 }
 
+html:has([value="dark"]:checked) {
+  color-scheme: dark;
+}
 /**************************
 * MARK: Algemene Styling
 **************************/
@@ -63,6 +71,33 @@ footer {
 **************************/
 
 main {
+  display: grid;
+  gap: 1em;
+  padding: 1em;
+  grid-template-columns: 1fr 1fr;
+
+  @media (width > 28em) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  @media (width > 40em) {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.folder {
+  color: var(--window-text);
+  background-color: var(--window);
+  text-decoration: none;
+  text-align: center;
+  padding: 1em;
+  border: 0.2em solid var(--border-light);
+  box-shadow: 0.2em 0.2em var(--border-dark);
+}
+
+.folder:hover {
+  background-color: var(--titlebar);
+  color: var(--title-text);
 }
 
 /**************************
@@ -74,15 +109,43 @@ article {
   box-shadow: 0.2em 0.2em var(--border-dark);
   margin-bottom: 1em;
   padding: 0.3em;
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: min(90%, 30em);
+  max-height: 80vh;
+  overflow-y: auto;
+  z-index: 10;
+  color: var(--window-text);
+}
+
+article:target {
+  display: block;
 }
 
 article h2 {
   background-color: var(--titlebar);
-  color: var(--border-light);
+  color: var(--title-text);
   margin: 0;
   padding: 0.3em;
 }
 
 article p {
   padding: 0.5em;
+}
+
+.close {
+  display: block;
+  text-align: right;
+  color: var(--window-text);
+  font-size: 1.5em;
+  text-decoration: none;
+}
+
+a:focus-visible,
+input:focus-visible {
+  outline: 0.2em solid var(--titlebar);
+  outline-offset: 0.2em;
 }

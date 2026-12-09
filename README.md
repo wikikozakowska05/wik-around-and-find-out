@@ -19,6 +19,7 @@ Tijdens dit practicum heb ik geleerd hoe ik met CSS Grid een layout kan opbouwen
 
 vrijdag 20 nov
 Vanuit mijn Crazy 8-schetsen verder gewerkt aan verschillende mobiele ontwerprichtingen. Gekozen voor een retro desktop, geïnspireerd op Windows 98. Mijn schets vertaald naar een semantische HTML-structuur. Een eerste CSS-opzet gemaakt met custom properties, kleuren en retro computervensters. Dit ontwerp spreekt mij het meeste aan omdat het webby is, het voelt niet als standaard website, het interactief en uitbreidbaar door de meerdere mappen.
+<img src="./readme-images/schets1stemobile.png" width="200" alt="schets van eerste opzet digital garden">
 <img src="./readme-images/voorbeeldeerstehtmlcssopzet.png" width="200" alt="sc van eerste opzet digital garden">
 check-out: welke feedback heb ik gehad? NOG AANVULLEN
 

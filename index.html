@@ -19,6 +19,20 @@
   <body>
     <header>
       <h1>MY BRAIN IS 37 TABS OPEN</h1>
+      <fieldset>
+        <legend>Kies een thema</legend>
+
+        <label>
+          <input type="radio" name="theme" value="light" />
+          Funky mode
+        </label>
+
+        <label>
+          <input type="radio" name="theme" value="dark" checked />
+          Windows 98
+        </label>
+      </fieldset>
+
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -28,39 +42,46 @@
     </header>
 
     <main>
-      <article>
-        <h2>about me</h2>
+      <a href="#about" class="folder">📁 About me</a>
+      <a href="#nostalgia" class="folder">📁 Nostalgia</a>
+      <a href="#memes" class="folder">📁 Memes</a>
+      <a href="#brainrot" class="folder">📁 Brain rot</a>
+      <a href="#rabbitholes" class="folder">📁 Rabbit holes</a>
+      <a href="#random" class="folder">📁 Random</a>
 
+      <article id="about">
+        <h2>About me</h2>
+        <a href="#" class="close" aria-label="Sluiten">×</a>
         <p>Alinea...</p>
       </article>
 
-      <article>
+      <article id="nostalgia">
         <h2>Nostalgia</h2>
-
+        <a href="#" class="close" aria-label="Sluiten">×</a>
         <p>Nog een alinea...</p>
       </article>
 
-      <article>
+      <article id="memes">
         <h2>Memes</h2>
-
+        <a href="#" class="close" aria-label="Sluiten">×</a>
         <p>Nog een alinea...</p>
       </article>
 
-      <article>
-        <h2>Brain rot</h2>
-
+      <article id="brainrot">
+        <h2>Brainrot</h2>
+        <a href="#" class="close" aria-label="Sluiten">×</a>
         <p>Nog een alinea...</p>
       </article>
 
-      <article>
-        <h2>Rabbit holes</h2>
-
+      <article id="rabbitholes">
+        <h2>Rabbitholes</h2>
+        <a href="#" class="close" aria-label="Sluiten">×</a>
         <p>Nog een alinea...</p>
       </article>
 
-      <article>
+      <article id="random">
         <h2>Random</h2>
-
+        <a href="#" class="close" aria-label="Sluiten">×</a>
         <p>Nog een alinea...</p>
       </article>
     </main>
