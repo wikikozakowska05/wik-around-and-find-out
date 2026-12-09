@@ -1,3 +1,8 @@
+### workshop 4
+
+maandag 23 nov
+Als huiswerk heb ik het eerste ontwerp proberen te veranderen/ aan te scherpen met de kennis die ik tot nu toe heb.
+
 ### practicum grid 101 + media queries 101
 
 vrijdag 20 nov practicum grid 101 + media queries 101 (sanne)
@@ -14,6 +19,7 @@ Tijdens dit practicum heb ik geleerd hoe ik met CSS Grid een layout kan opbouwen
 
 vrijdag 20 nov
 Vanuit mijn Crazy 8-schetsen verder gewerkt aan verschillende mobiele ontwerprichtingen. Gekozen voor een retro desktop, geïnspireerd op Windows 98. Mijn schets vertaald naar een semantische HTML-structuur. Een eerste CSS-opzet gemaakt met custom properties, kleuren en retro computervensters. Dit ontwerp spreekt mij het meeste aan omdat het webby is, het voelt niet als standaard website, het interactief en uitbreidbaar door de meerdere mappen.
+<img src="./readme-images/voorbeeldeerstehtmlcssopzet.png" width="200" alt="sc van eerste opzet digital garden">
 check-out: welke feedback heb ik gehad? NOG AANVULLEN
 
 ### Practicum – Mooie kleuren en gradients
@@ -124,8 +130,6 @@ Ik heb gekozen voor wikaroundandfindout heb ik gekoppeld via transip aan de gith
 
 Beschrijf hoe je aanpassingen aan jouw pagina kunt maken en hoe je er voor zorgt dat die op het web gepubliceerd worden.
 Ik kan aanpassingen maken in vscodium, als ik ze daar opsla worden ze automatisch doorgevoerd naar mijn domein pagina
-
-maandag 23 nov worksop 4
 
 dinsdag 24 nov practicum everything images
 
