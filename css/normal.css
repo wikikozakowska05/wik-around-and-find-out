@@ -1,14 +1,20 @@
 /**************************
 * MARK: Fonts
 **************************/
-
+/* algemneen lettertype*/
 @font-face {
   font-family: "Comic Relief";
   src: url(../fonts/ComicRelief-Regular.woff2);
   font-weight: 400;
   font-style: normal;
 }
-
+/*lettertype voor titel*/
+@font-face {
+  font-family: "Silkscreen";
+  src: url(../fonts/silkscreen/Silkscreen/Silkscreen-Regular.ttf);
+  font-weight: 400;
+  font-style: normal;
+}
 /**************************
 * MARK: Custom properties
 **************************/
@@ -24,11 +30,20 @@ html {
   --title-text: #ffffff;
   --border-light: light-dark(#aaff00, #ffffff);
   --border-dark: light-dark(#7628ce, #808080);
+
+  /* Rickroll knop */
+  --button-red: #ff0000;
+  --button-dark: #aa0000;
+  --button-light: #ff8080;
+  --button-border: #c0c0c0;
+  --button-shadow: #333333;
+  --button-text: #ffffff;
 }
+/* funky mode wordt actief */
 html:has([value="light"]:checked) {
   color-scheme: light;
 }
-
+/* windows mode wordt actief */
 html:has([value="dark"]:checked) {
   color-scheme: dark;
 }
@@ -36,16 +51,19 @@ html:has([value="dark"]:checked) {
 * MARK: Algemene Styling
 **************************/
 
+/* Padding en borders zijn dan binnen de ingestelde breedte */
 *,
 *::after,
 *::before {
   box-sizing: border-box;
 }
 
+/* Afbeeldingen worden niet breder dan hun container */
 img {
   max-width: 100%;
 }
 
+/* Algemene typografie en themakleuren */
 body {
   font-family: "Comic Relief", system-ui;
   background-color: var(--background);
@@ -57,6 +75,14 @@ body {
 **************************/
 
 header {
+  /* pixel font voor de titel */
+  h1 {
+    font-family: "Silkscreen", monospace;
+    font-weight: 400;
+    font-size: clamp(2.5rem, 8vw, 8rem);
+    text-align: center;
+    margin: 1em 0;
+  }
 }
 
 /**************************
@@ -70,21 +96,24 @@ footer {
 * MARK: Main
 **************************/
 
+/* Mobile grid voor de mapjes */
 main {
   display: grid;
   gap: 1em;
   padding: 1em;
   grid-template-columns: 1fr 1fr;
 
+  /* middelgroot scherm 3 kolom*/
   @media (width > 28em) {
     grid-template-columns: 1fr 1fr 1fr;
   }
-
+  /* middelgroot scherm 6 kolom*/
   @media (width > 40em) {
     grid-template-columns: repeat(6, 1fr);
   }
 }
 
+/* klikbare mapjes stijl */
 .folder {
   color: var(--window-text);
   background-color: var(--window);
@@ -94,7 +123,7 @@ main {
   border: 0.2em solid var(--border-light);
   box-shadow: 0.2em 0.2em var(--border-dark);
 }
-
+/* feedback als muis op knop dan knop groter */
 .folder:hover {
   background-color: var(--titlebar);
   color: var(--title-text);
@@ -103,28 +132,36 @@ main {
 /**************************
 * MARK: Section ...
 **************************/
+
 article {
+  /* Windows-achtige vormgeving */
   background-color: var(--window);
   border: 0.2em solid var(--border-light);
   box-shadow: 0.2em 0.2em var(--border-dark);
   margin-bottom: 1em;
   padding: 0.3em;
+  /* mapjes zijn standaard verborgen */
   display: none;
+  /* Venster midden in de viewport */
   position: fixed;
   top: 50%;
   left: 50%;
   translate: -50% -50%;
+  /* Responsive afmetingen van het venster */
   width: min(90%, 30em);
   max-height: 80vh;
+  /* Scrollen wanneer de info niet past */
   overflow-y: auto;
+  /* mapje boven de normale pagina plaatsen */
   z-index: 10;
   color: var(--window-text);
 }
-
+/* laat de info zien waarnaar de aangeklikte map verwijst */
 article:target {
   display: block;
 }
 
+/* Gekleurde titelbalk van het venster */
 article h2 {
   background-color: var(--titlebar);
   color: var(--title-text);
@@ -132,10 +169,12 @@ article h2 {
   padding: 0.3em;
 }
 
+/* Binnenruimte bij alinea's */
 article p {
   padding: 0.5em;
 }
 
+/* Kruisje waarmee het mapje sluit */
 .close {
   display: block;
   text-align: right;
@@ -148,4 +187,80 @@ a:focus-visible,
 input:focus-visible {
   outline: 0.2em solid var(--titlebar);
   outline-offset: 0.2em;
+}
+
+/* Foto en intro naast elkaar */
+.intro {
+  display: grid;
+  grid-template-columns: 35fr 65fr;
+  gap: 1em;
+  padding: 1em;
+}
+
+/* Standaardmarge boven de tussenkop weg */
+.intro h3 {
+  margin-top: 0;
+  margin-bottom: 0.5em;
+}
+
+/* Tekst netjes laten aansluiten op kopje */
+.intro p {
+  margin: 0;
+  padding: 0;
+}
+/* portret */
+.intro img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 0.2em solid var(--border-dark);
+}
+
+/* gif */
+#about > img {
+  width: 100%;
+  display: block;
+  margin: auto;
+}
+
+.rickroll {
+  /* rechtsonder op het scherm */
+  position: fixed;
+  bottom: 2em;
+  right: 2em;
+
+  /* vorm van de knop */
+  width: 7em;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+
+  /* Lichtinval en kleur voor 3d */
+  background: radial-gradient(
+    at 30% 20%,
+    var(--button-light),
+    var(--button-red),
+    var(--button-dark)
+  );
+  /* Grijze rand en schaduw */
+  border: 0.4em solid var(--button-border);
+  box-shadow: 0.2em 0.3em var(--button-shadow);
+
+  display: grid;
+  place-items: center;
+
+  /* tekst */
+  color: var(--button-text);
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 1em;
+}
+
+/* Knop wordt groter tijdens hover */
+.rickroll:hover {
+  scale: 1.05;
+}
+/* Knop wordt kleiner tijdens het indrukken */
+.rickroll:active {
+  scale: 0.95;
 }
