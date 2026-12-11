@@ -189,6 +189,23 @@ input:focus-visible {
   outline-offset: 0.2em;
 }
 
+/* Skiplink */
+body > a:first-of-type {
+  position: absolute;
+  padding: 1em;
+  background: var(--titlebar);
+  color: var(--title-text);
+  margin: 1em;
+  transition: 0.2s;
+  top: -5em;
+}
+
+body > a:first-of-type:focus {
+  top: 0;
+  outline: 0.2em dashed var(--text);
+  outline-offset: 0.2em;
+}
+
 /* Foto en intro naast elkaar */
 .intro {
   display: grid;
