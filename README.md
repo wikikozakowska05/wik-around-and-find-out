@@ -161,3 +161,12 @@ Tijdens dit practicum heb ik geleerd hoe belangrijk toegankelijkheid is bij het 
 
 workshop 10
 woensdag 9 dec
+vrijdag 11 dec workshop retrospective
+maandag 14 dec workshop sprint 3 start
+check-out:
+Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
+Kerning is de ruimte tussen twee specifieke letters, tracking is de ruimte tussen alle letters en leading is de afstand tussen tekstregels. Flush-left, flush-right, centered en justified gaan over hoe je tekst uitlijnt. Indent en outdent bepalen of tekst naar binnen of naar buiten inspringt. Een modular scale zorgt voor samenhang tussen verschillende lettergroottes. Movable type is een oude druktechniek waarbij losse letters worden gebruikt. Een focuspunt is waar je als eerste naar kijkt en spatial tension is de spanning die ontstaat door de plaatsing van elementen. Met de vijf soorten contrast (grootte, gewicht, kleur, vorm en richting) kun je nadruk en hiërarchie aanbrengen in een ontwerp.
+Wat is jouw ideale regellengte (measure)? Leg uit waarom.
+Mijn ideale regellengte ligt rond de 45 tot 65 tekens. Bij een te lange regel raak ik sneller kwijt waar de volgende regel begint. Bij een te korte regel moet ik juist te vaak naar een nieuwe regel springen. Een gemiddelde regellengte zorgt daarom voor een prettig leesritme en meer rust.
+Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
+Ik zou kiezen voor grootte. Door belangrijke woorden groter te maken dan andere woorden, kun je direct bepalen waar iemand als eerste naar kijkt. Daarnaast kun je met verschillende lettergroottes ritme, nadruk en expressie creëren, zonder meerdere lettertypes of andere visuele middelen te gebruiken.
