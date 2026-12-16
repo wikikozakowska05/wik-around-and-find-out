@@ -216,4 +216,4 @@ Ik zou kiezen voor grootte. Door belangrijke woorden groter te maken dan andere 
 
 ### practicum dinsdag 15 december (27)
 
-- we gaan het practicum uit sprint 0 nog eens doen
+we gaan het practicum uit sprint 0 nog eens doen. Aangezien ik deze al heb gedaan heb ik besloten om alvast het huiswerk te doen voor woensdag en de tekst in html te zetten.
