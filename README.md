@@ -199,10 +199,10 @@ En we gaan vooruit en we gaan vooruit en we gaan vooruit
 dit is het stuk wat ik heb gekozen voor nu, dit heb ik gedaan omdat er veel termen die met internet, en gen-z van nu te maken hebben. EN omdat er voor de bridge een heel goed rytmisch stuk zit wat ik heel erg vet vind.
 
 van dit stuk heb ik 10 verschillende schetsen gemaakt, ik heb hierbij gelet op ritme en hierarchie:
-<img src="./readme-images/schetsentijdsgeest1.jpg" width="200" alt="schets van de songtekst tijdsgeest.">
-<img src="./readme-images/schetsentijdsgeest2.jpg" width="200" alt="schets van de songtekst tijdsgeest.">
+<img src="./readme-images/tijdsgeestschets1.jpg" width="200" alt="schets van de songtekst tijdsgeest.">
+<img src="./readme-images/ijdsgeestschets2.jpg" width="200" alt="schets van de songtekst tijdsgeest.">
 Ik heb daarna het besproken met klasgenoten en gekozen voor een combinatie van de eerste en 3de schets. Het gehaaste van het eerste beschrijft heel goed de haast die hij heeft, en dat hij haast naar de rijm. En de 3de schets geeft belang aan het woord tijdsgeest, wat ik graag groter wil laten lijken. Ik heb daarna een schets gemaakt die de 2 combineert en geannoteerd met bv h1 etc.
-<img src="./readme-images/schetsentijdsgeest3.jpg" width="200" alt="schets van de songtekst tijdsgeest.">
+<img src="./readme-images/tijdsgeestschets3.jpg" width="200" alt="schets van de songtekst tijdsgeest.">
 check-out:
 Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)
 Kerning is de ruimte tussen twee specifieke letters, tracking is de ruimte tussen alle letters en leading is de afstand tussen tekstregels. Flush-left, flush-right, centered en justified gaan over hoe je tekst uitlijnt. Indent en outdent bepalen of tekst naar binnen of naar buiten inspringt. Een modular scale zorgt voor samenhang tussen verschillende lettergroottes. Movable type is een oude druktechniek waarbij losse letters worden gebruikt. Een focuspunt is waar je als eerste naar kijkt en spatial tension is de spanning die ontstaat door de plaatsing van elementen. Met de vijf soorten contrast (grootte, gewicht, kleur, vorm en richting) kun je nadruk en hiërarchie aanbrengen in een ontwerp.
