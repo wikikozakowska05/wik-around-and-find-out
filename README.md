@@ -200,7 +200,7 @@ dit is het stuk wat ik heb gekozen voor nu, dit heb ik gedaan omdat er veel term
 
 van dit stuk heb ik 10 verschillende schetsen gemaakt, ik heb hierbij gelet op ritme en hierarchie:
 <img src="./readme-images/tijdsgeestschets1.jpg" width="200" alt="schets van de songtekst tijdsgeest.">
-<img src="./readme-images/ijdsgeestschets2.jpg" width="200" alt="schets van de songtekst tijdsgeest.">
+<img src="./readme-images/tijdsgeestschets2.jpg" width="200" alt="schets van de songtekst tijdsgeest.">
 Ik heb daarna het besproken met klasgenoten en gekozen voor een combinatie van de eerste en 3de schets. Het gehaaste van het eerste beschrijft heel goed de haast die hij heeft, en dat hij haast naar de rijm. En de 3de schets geeft belang aan het woord tijdsgeest, wat ik graag groter wil laten lijken. Ik heb daarna een schets gemaakt die de 2 combineert en geannoteerd met bv h1 etc.
 <img src="./readme-images/tijdsgeestschets3.jpg" width="200" alt="schets van de songtekst tijdsgeest.">
 check-out:
